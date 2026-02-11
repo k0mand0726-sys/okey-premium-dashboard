@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang='tr'>
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Okey Premium Dashboard</title>
+    <link rel='stylesheet' href='styles.css'>
+    <link href='https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap' rel='stylesheet'>
+</head>
+<body>
+    <div class='dashboard'>
+        <aside class='sidebar'>
+            <div class='logo'>OKEY <span>PRIME</span></div>
+            <nav>
+                <div class='nav-item active'>Ana Sayfa</div>
+                <div class='nav-item'>Turnuvalar</div>
+                <div class='nav-item'>Market</div>
+                <div class='nav-item'>Ayarlar</div>
+            </nav>
+            <div class='user-profile'>
+                <div class='avatar'>EP</div>
+                <div class='user-info'>
+                    <p>Emir Prime</p>
+                    <span>Level 42</span>
+                </div>
+            </div>
+        </aside>
+        <main class='main-content'>
+            <header>
+                <h1>Oyun Masası #742</h1>
+                <div class='stats'>
+                    <div class='stat-card'>💰 1,250,000 Çip</div>
+                    <div class='stat-card'>🏆 142 Galibiyet</div>
+                </div>
+            </header>
+            <section class='game-area'>
+                <div class='table'>
+                    <div class='player top'>Rakip 2</div>
+                    <div class='player left'>Rakip 1</div>
+                    <div class='player right'>Rakip 3</div>
+                    <div class='center-deck'>
+                        <div class='tile indicator'>7 Blue</div>
+                        <div class='deck-stack'>Deste</div>
+                    </div>
+                    <div class='player-hand' id='hand'>
+                        <!-- Tiles will be generated here -->
+                    </div>
+                </div>
+            </section>
+            <section class='controls'>
+                <button class='btn btn-primary'>Taş Çek</button>
+                <button class='btn btn-secondary'>Seri Yap</button>
+                <button class='btn btn-danger'>Bitiş</button>
+            </section>
+        </main>
+    </div>
+    <script src='script.js'></script>
+</body>
+</html>
